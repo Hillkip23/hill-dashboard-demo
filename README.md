@@ -1,4 +1,4 @@
-# Metropol Analytics Dashboard — Full Portfolio Prototype
+# Hill Analytics Dashboard — Full Portfolio Prototype
 
 A single, working Streamlit app covering **all six concepts**, structured
 as modules inside Metropol's existing Analytics Dashboard — extending
