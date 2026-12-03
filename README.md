@@ -1,7 +1,7 @@
 # Hill Analytics Dashboard — Full Portfolio Prototype
 
 A single, working Streamlit app covering **all six concepts**, structured
-as modules inside Metropol's existing Analytics Dashboard — extending
+as modules inside Hill's existing Analytics Dashboard — extending
 modules that already exist (Portfolio Monitoring, Risk Exposure, Collection
 Prioritization, Mobile Facilities) rather than pitching six separate tools.
 
